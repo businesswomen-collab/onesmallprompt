@@ -1,0 +1,27 @@
+Lesson 1.3: From CSV to dashboard in one prompt (Free plan).
+
+Upload your sales file (+ > Add files or photos). Just ask in chat. No template needed. Paste this:
+
+Build an interactive dashboard from this sales file, as an artifact.
+
+Top row: 4 tiles: total revenue, number of orders, average order value, number of returns.
+Below: revenue by month, revenue by product, revenue by city.
+Add a month filter and a city filter that update every tile and chart.
+
+Rules: count every row as one order, including returns. Returns have a negative Qty and reduce revenue. Show money in ₹ with Indian commas. Keep the design simple.
+
+Check it: with our free demo file you should see revenue ₹8,91,473, 340 orders, average order ₹2,622 and 7 returns. November in the month chart: ₹1,66,359. Different? Ask Claude: "Show me how you calculated each tile."
+
+On the Free plan the dashboard stays private to you. Sharing it by link needs a paid plan.
+
+Save this, then build yours with the demo file (link in bio).
+
+Next: 1.4 Describe an Excel file, get it built.
+
+Stuck, or want help with your own data? Comment your question below and I'll help.
+Want a Claude automation for your job or industry? Comment the task. Each week I turn one request into a video.
+
+Tested on Claude's Free plan (Sonnet 5.5), 1 Dec 2026. Screen recording is real, sped up. Facts checked 1 Dec 2026.
+Independent lessons. Not affiliated with Anthropic.
+
+#claudeai #dashboard #dataanalysis #automation #aiforwork
