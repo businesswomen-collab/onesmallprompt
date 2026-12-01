@@ -1,0 +1,354 @@
+Order ID,Date,Customer,City,Product,Qty,Unit Price,Total,Salesperson
+SO-10501,2026-07-01,Neha Iyer,pune,Curtains,3,1450,4350,Asha
+SO-10543,02 Jul 2026,Arjun Joshi,mumbai,Table lamp,1,"1,650",1650,Asha
+SO-10518,03-07-2026,Sanjay Iyer,nagpur,Cushion covers,1,399,399,Asha
+SO-10521,04/07/2026,Sneha Shah,Nashik,Bedsheet set,1,Rs. 1199,1199,Rohan
+SO-10553,2026-07-04,Sanjay Mehta,Nashik,Wall art,1,Rs. 2200,2200,Rohan
+SO-10516,05/07/2026,Arjun Mehta,Bengaluru,Cushion covers,1,Rs. 399,399,Kabir
+SO-10523,05/07/2026,Arjun Joshi,Pune,Bedsheet set,1,"1,199",1199,Meera
+SO-10526,05 Jul 2026,Arjun Iyer,Nasik,Bedsheet set,3,"1,199",3597,Kabir
+SO-10550,05-07-2026,Manoj Kulkarni,Nasik,Wall art,1,"2,200",2200,Meera
+SO-10551,06-07-2026,Divya Mehta,bangalore,Wall art,2,2200,4400,Asha
+SO-10515,07/07/2026,Manoj Khan,Bombay,Cushion covers,3,399,1197,Meera
+SO-10536,2026-07-07,Rahul Iyer,Nasik,Rug,2,"₹2,899",5798,Kabir
+SO-10547,07/07/2026,Neha Mehta,nagpur,Wall art,3,"₹2,200",6600,Rohan
+SO-10525,2026-07-08,Priya Khan,Pune ,Bedsheet set,2,Rs. 1199,2398,Rohan
+SO-10529,08/07/2026,Anil Nair,Bengaluru,Bedsheet set,1,1199,1199,Rohan
+SO-10533,2026-07-08,Neha Patil,Pune,Rug,2,2899,,Kabir
+SO-10537,08/07/2026,Ritu Joshi,pune,Rug,1,"₹2,899",2899,Asha
+SO-10537,08/07/2026,Ritu Joshi,pune,Rug,1,"₹2,899",2899,Asha
+SO-10555,09 Jul 2026,Rahul Mehta,Pune,Wall art,1,"₹2,200",2200,Asha
+SO-10542,10 Jul 2026,Kavya Joshi,Pune,Table lamp,1,Rs. 1650,1650,Meera
+SO-10505,11 Jul 2026,Farhan Rao,pune,Curtains,1,Rs. 1450,1450,Asha
+SO-10556,11-07-2026,Vikram Iyer,nagpur,Wall art,1,"2,200",2200,Kabir
+SO-10511,12 Jul 2026,Divya Patil,Bangalore,Cushion covers,1,399,399,Rohan
+SO-10534,12-07-2026,Ritu Shah,Pune,Rug,2,Rs. 2899,5798,Asha
+SO-10506,13-07-2026,Pooja Nair,Nashik,Curtains,1,1450,1450,Asha
+SO-10510,13 Jul 2026,Ritu Rao,Mumbai,Cushion covers,1,399,399,Meera
+SO-10519,13/07/2026,Arjun Mehta,bangalore,Bedsheet set,2,Rs. 1199,2398,Asha
+SO-10519,13/07/2026,Arjun Mehta,bangalore,Bedsheet set,2,Rs. 1199,2398,Asha
+SO-10535,13 Jul 2026,Ritu Patil,Bombay,Rug,3,Rs. 2899,8697,Rohan
+SO-10540,13/07/2026,Farhan Khan,Nasik,Table lamp,1,1650,1650,Kabir
+SO-10504,15 Jul 2026,Ritu Shah,mumbai,Curtains,2,"₹1,450",2900,Kabir
+SO-10524,16/07/2026,Pooja Mehta,Mumbai,Bedsheet set,1,1199,1199,Asha
+SO-10524,16/07/2026,Pooja Mehta,Mumbai,Bedsheet set,1,1199,1199,Asha
+SO-10539,16 Jul 2026,Rahul Shah,mumbai,Rug,2,Rs. 2899,5798,Kabir
+SO-10522,17/07/2026,Vikram Joshi,Bengaluru,Bedsheet set,1,Rs. 1199,1199,Rohan
+SO-10503,2026-07-18,Divya Joshi,Nagpur,Curtains,1,1450,,Rohan
+SO-10512,18 Jul 2026,Sneha Deshmukh,Nashik,Cushion covers,3,₹399,1197,Rohan
+SO-10532,18-07-2026,Manoj Nair,bangalore,Rug,1,2899,2899,Kabir
+SO-10557,18-07-2026,Manoj Iyer,Bengaluru,Wall art,1,2200,2200,Asha
+SO-10502,19/07/2026,Priya Kulkarni,mumbai,Curtains,-1,"₹1,450",-1450,Asha
+SO-10530,19-07-2026,Divya Shah,Mumbai,Bedsheet set,-1,"1,199",-1199,Asha
+SO-10546,2026-07-20,Kavya Nair,bangalore,Table lamp,1,"1,650",1650,Meera
+SO-10549,20/07/2026,Priya Joshi,mumbai,Wall art,2,"₹2,200",4400,Meera
+SO-10538,2026-07-21,Priya Kulkarni,Mumbai,Rug,2,"₹2,899",5798,Kabir
+SO-10513,22 Jul 2026,Farhan Shah,mumbai,Cushion covers,1,Rs. 399,,Asha
+SO-10520,2026-07-22,Manoj Joshi,Nasik,Bedsheet set,3,"1,199",3597,Meera
+SO-10528,22 Jul 2026,Manoj Joshi,Nagpur,Bedsheet set,3,"1,199",3597,Asha
+SO-10545,22 Jul 2026,Manoj Nair,Mumbai,Table lamp,1,"₹1,650",1650,Asha
+SO-10548,22/07/2026,Pooja Patil,Pune ,Wall art,3,2200,6600,Kabir
+SO-10552,22 Jul 2026,Imran Patil,mumbai,Wall art,2,"₹2,200",4400,Meera
+SO-10509,2026-07-23,Neha Mehta,pune,Curtains,1,"1,450",1450,Rohan
+SO-10541,23 Jul 2026,Arjun Khan,Bombay,Table lamp,3,1650,4950,Rohan
+SO-10554,23/07/2026,Imran Mehta,Bengaluru,Wall art,1,"2,200",2200,Kabir
+SO-10507,24-07-2026,Manoj Deshmukh,Pune,Curtains,2,"₹1,450",2900,Meera
+SO-10514,26/07/2026,Priya Kulkarni,Bangalore,Cushion covers,1,₹399,399,Meera
+SO-10508,2026-07-27,Ritu Rao,Bangalore,Curtains,3,1450,4350,Rohan
+SO-10531,28/07/2026,Neha Mehta,Nagpur,Rug,1,Rs. 2899,2899,Rohan
+SO-10517,29/07/2026,Neha Iyer,Bangalore,Cushion covers,2,₹399,798,Kabir
+SO-10527,2026-07-31,Farhan Kulkarni,Nasik,Bedsheet set,1,Rs. 1199,1199,Kabir
+SO-10544,2026-07-31,Sanjay Patil,Bangalore,Table lamp,2,"1,650",3300,Asha
+SO-10605,01 Aug 2026,Priya Deshmukh,Nasik,Table lamp,2,1650,3300,Kabir
+SO-10567,04 Aug 2026,Vikram Shah,PUNE,Curtains,1,"₹1,450",1450,Kabir
+SO-10618,04 Aug 2026,Pooja Iyer,Nashik,Wall art,1,"₹2,200",2200,Asha
+SO-10595,05-08-2026,Vikram Deshmukh,Nasik,Rug,2,Rs. 2899,5798,Rohan
+SO-10562,06/08/2026,Farhan Deshmukh,Bombay,Curtains,3,"₹1,450",4350,Meera
+SO-10563,06/08/2026,Ritu Shah,nagpur,Curtains,3,"1,450",4350,Rohan
+SO-10581,06 Aug 2026,Anil Joshi,mumbai,Bedsheet set,3,Rs. 1199,3597,Asha
+SO-10564,2026-08-07,Ritu Kulkarni,Mumbai,Curtains,2,"₹1,450",2900,Asha
+SO-10599,07 Aug 2026,Neha Iyer,Nagpur,Rug,1,2899,2899,Asha
+SO-10578,08-08-2026,Anil Kulkarni,Nagpur,Cushion covers,1,399,399,Asha
+SO-10592,08/08/2026,Anil Deshmukh,Nashik,Rug,1,"₹2,899",,Kabir
+SO-10598,08 Aug 2026,Imran Shah,PUNE,Rug,3,2899,8697,Rohan
+SO-10613,08 Aug 2026,Vikram Nair,Nasik,Wall art,2,2200,,Kabir
+SO-10586,09 Aug 2026,Vikram Kulkarni,Nashik,Bedsheet set,2,1199,2398,Meera
+SO-10597,2026-08-09,Divya Joshi,PUNE,Rug,1,2899,2899,Meera
+SO-10622,09 Aug 2026,Priya Deshmukh,Nagpur,Wall art,2,2200,4400,Asha
+SO-10572,11/08/2026,Arjun Iyer,Mumbai,Cushion covers,2,₹399,798,Kabir
+SO-10587,2026-08-11,Sanjay Kulkarni,nagpur,Bedsheet set,2,"1,199",2398,Rohan
+SO-10609,11-08-2026,Pooja Iyer,nagpur,Table lamp,1,Rs. 1650,1650,Rohan
+SO-10616,11/08/2026,Farhan Iyer,mumbai,Wall art,1,"₹2,200",2200,Rohan
+SO-10568,12-08-2026,Rahul Nair,bangalore,Curtains,3,1450,,Asha
+SO-10570,12 Aug 2026,Imran Rao,Bangalore,Cushion covers,2,Rs. 399,,Meera
+SO-10604,12-08-2026,Pooja Patil,bangalore,Table lamp,2,"₹1,650",,Meera
+SO-10610,12 Aug 2026,Manoj Nair,Nasik,Table lamp,1,1650,1650,Asha
+SO-10574,13-08-2026,Vikram Mehta,Mumbai,Cushion covers,2,₹399,798,Kabir
+SO-10580,13 Aug 2026,Divya Shah,PUNE,Cushion covers,1,399,399,Kabir
+SO-10589,2026-08-14,Rahul Deshmukh,bangalore,Bedsheet set,1,1199,1199,Asha
+SO-10579,2026-08-15,Kavya Kulkarni,Nagpur,Cushion covers,2,₹399,798,Kabir
+SO-10582,15 Aug 2026,Imran Joshi,Bengaluru,Bedsheet set,1,"1,199",1199,Meera
+SO-10596,15/08/2026,Manoj Deshmukh,Nasik,Rug,1,"2,899",2899,Kabir
+SO-10607,15/08/2026,Kavya Mehta,Nashik,Table lamp,2,"1,650",,Rohan
+SO-10577,17 Aug 2026,Pooja Patil,Mumbai,Cushion covers,3,399,1197,Meera
+SO-10611,17 Aug 2026,Divya Deshmukh,nagpur,Table lamp,1,1650,1650,Rohan
+SO-10591,18 Aug 2026,Farhan Nair,Bombay,Rug,3,"₹2,899",8697,Kabir
+SO-10614,18 Aug 2026,Divya Joshi,Nasik,Wall art,2,"₹2,200",4400,Meera
+SO-10558,19 Aug 2026,Sanjay Shah,Nashik,Curtains,2,"1,450",2900,Meera
+SO-10600,19-08-2026,Vikram Rao,Mumbai,Rug,1,"2,899",2899,Asha
+SO-10602,19/08/2026,Rahul Deshmukh,mumbai,Rug,3,Rs. 2899,8697,Asha
+SO-10603,19-08-2026,Neha Patil,Nashik,Rug,3,2899,8697,Asha
+SO-10621,19 Aug 2026,Sneha Rao,Bombay,Wall art,1,"2,200",2200,Asha
+SO-10623,19-08-2026,Sanjay Iyer,Bengaluru,Wall art,3,Rs. 2200,6600,Meera
+SO-10566,21 Aug 2026,Ritu Joshi,Nashik,Curtains,2,1450,,Asha
+SO-10612,21-08-2026,Farhan Shah,PUNE,Wall art,3,Rs. 2200,,Meera
+SO-10565,22 Aug 2026,Vikram Patil,Nasik,Curtains,1,1450,1450,Meera
+SO-10571,22/08/2026,Vikram Joshi,Nashik,Cushion covers,1,Rs. 399,399,Kabir
+SO-10571,22/08/2026,Vikram Joshi,Nashik,Cushion covers,1,Rs. 399,399,Kabir
+SO-10573,2026-08-22,Manoj Iyer,Bangalore,Cushion covers,2,399,798,Meera
+SO-10573,2026-08-22,Manoj Iyer,Bangalore,Cushion covers,2,399,798,Meera
+SO-10576,22-08-2026,Farhan Iyer,pune,Cushion covers,1,Rs. 399,399,Meera
+SO-10588,2026-08-23,Rahul Rao,Bangalore,Bedsheet set,1,1199,1199,Kabir
+SO-10606,23/08/2026,Divya Joshi,Nasik,Table lamp,1,"₹1,650",1650,Kabir
+SO-10615,23/08/2026,Vikram Kulkarni,PUNE,Wall art,2,2200,4400,Rohan
+SO-10619,2026-08-23,Anil Shah,bangalore,Wall art,2,Rs. 2200,4400,Meera
+SO-10620,2026-08-23,Farhan Khan,Pune ,Wall art,1,"2,200",2200,Asha
+SO-10593,24/08/2026,Manoj Iyer,Bangalore,Rug,1,"2,899",2899,Asha
+SO-10617,24/08/2026,Kavya Joshi,Bangalore,Wall art,2,"2,200",4400,Meera
+SO-10560,25 Aug 2026,Rahul Nair,Bombay,Curtains,2,"1,450",2900,Rohan
+SO-10601,25 Aug 2026,Priya Nair,pune,Rug,1,"2,899",2899,Meera
+SO-10575,26 Aug 2026,Pooja Khan,nagpur,Cushion covers,2,399,798,Kabir
+SO-10585,27/08/2026,Farhan Joshi,Nagpur,Bedsheet set,3,1199,3597,Rohan
+SO-10608,27 Aug 2026,Sneha Kulkarni,Nagpur,Table lamp,1,Rs. 1650,1650,Kabir
+SO-10561,28-08-2026,Farhan Iyer,nagpur,Curtains,1,Rs. 1450,1450,Asha
+SO-10590,2026-08-28,Anil Rao,Nashik,Bedsheet set,2,"1,199",2398,Kabir
+SO-10559,29 Aug 2026,Neha Kulkarni,Pune ,Curtains,1,1450,1450,Meera
+SO-10569,29 Aug 2026,Anil Deshmukh,Pune ,Cushion covers,2,Rs. 399,798,Rohan
+SO-10584,2026-08-29,Sneha Khan,Nashik,Bedsheet set,1,1199,1199,Rohan
+SO-10594,2026-08-30,Imran Shah,pune,Rug,2,2899,5798,Kabir
+SO-10583,31 Aug 2026,Divya Joshi,nagpur,Bedsheet set,2,Rs. 1199,2398,Kabir
+SO-10635,01-09-2026,Imran Nair,Bangalore,Cushion covers,1,₹399,399,Asha
+SO-10656,01/09/2026,Ritu Iyer,Pune ,Bedsheet set,3,"1,199",3597,Kabir
+SO-10629,02/09/2026,Vikram Khan,PUNE,Curtains,1,1450,1450,Rohan
+SO-10632,2026-09-02,Kavya Nair,Nasik,Curtains,1,1450,1450,Kabir
+SO-10681,02/09/2026,Sneha Patil,PUNE,Wall art,1,"2,200",2200,Rohan
+SO-10681,02/09/2026,Sneha Patil,PUNE,Wall art,1,"2,200",2200,Rohan
+SO-10634,03/09/2026,Rahul Rao,bangalore,Cushion covers,-1,Rs. 399,-399,Meera
+SO-10641,03-09-2026,Priya Deshmukh,Bangalore,Cushion covers,1,Rs. 399,399,Asha
+SO-10666,2026-09-03,Kavya Mehta,Nagpur,Rug,2,2899,,Meera
+SO-10677,2026-09-03,Arjun Patil,Nagpur,Table lamp,-1,"₹1,650",-1650,Meera
+SO-10631,04/09/2026,Sanjay Mehta,mumbai,Curtains,2,"₹1,450",2900,Asha
+SO-10633,2026-09-04,Divya Deshmukh,Nasik,Curtains,2,Rs. 1450,2900,Kabir
+SO-10676,05 Sep 2026,Divya Deshmukh,bangalore,Table lamp,1,"₹1,650",1650,Meera
+SO-10628,06 Sep 2026,Divya Nair,nagpur,Curtains,1,1450,1450,Meera
+SO-10663,06/09/2026,Ritu Deshmukh,Bangalore,Rug,1,Rs. 2899,2899,Rohan
+SO-10624,08/09/2026,Rahul Nair,Bengaluru,Curtains,1,"1,450",1450,Rohan
+SO-10653,08-09-2026,Divya Khan,Nagpur,Bedsheet set,2,"₹1,199",2398,Kabir
+SO-10627,09/09/2026,Neha Iyer,Bangalore,Curtains,3,1450,4350,Asha
+SO-10669,09 Sep 2026,Imran Shah,bangalore,Rug,1,"2,899",2899,Kabir
+SO-10669,09 Sep 2026,Imran Shah,bangalore,Rug,1,"2,899",2899,Kabir
+SO-10626,10 Sep 2026,Kavya Patil,mumbai,Curtains,2,1450,2900,Rohan
+SO-10640,10 Sep 2026,Ritu Joshi,pune,Cushion covers,3,399,1197,Kabir
+SO-10672,10-09-2026,Pooja Iyer,pune,Table lamp,-1,"1,650",-1650,Meera
+SO-10639,2026-09-11,Sanjay Rao,Nagpur,Cushion covers,3,₹399,1197,Kabir
+SO-10657,11/09/2026,Imran Patil,Nasik,Rug,2,Rs. 2899,5798,Kabir
+SO-10658,11 Sep 2026,Farhan Khan,Bangalore,Rug,3,"₹2,899",8697,Asha
+SO-10673,11/09/2026,Neha Iyer,bangalore,Table lamp,3,"₹1,650",4950,Meera
+SO-10662,12/09/2026,Neha Joshi,Nagpur,Rug,1,"2,899",2899,Rohan
+SO-10668,13-09-2026,Vikram Mehta,PUNE,Rug,2,2899,5798,Kabir
+SO-10660,14/09/2026,Divya Patil,nagpur,Rug,1,Rs. 2899,2899,Rohan
+SO-10652,15 Sep 2026,Divya Kulkarni,Bangalore,Bedsheet set,1,Rs. 1199,1199,Kabir
+SO-10667,15-09-2026,Rahul Khan,Pune,Rug,1,"₹2,899",2899,Rohan
+SO-10685,2026-09-15,Ritu Rao,pune,Wall art,2,"2,200",4400,Meera
+SO-10647,16 Sep 2026,Divya Mehta,nagpur,Bedsheet set,3,1199,3597,Kabir
+SO-10648,2026-09-16,Sanjay Deshmukh,mumbai,Bedsheet set,1,"1,199",1199,Rohan
+SO-10664,16-09-2026,Sneha Mehta,nagpur,Rug,2,"₹2,899",5798,Meera
+SO-10637,17-09-2026,Vikram Iyer,bangalore,Cushion covers,3,₹399,1197,Kabir
+SO-10674,17-09-2026,Ritu Iyer,Nasik,Table lamp,2,"1,650",3300,Kabir
+SO-10644,18-09-2026,Sneha Khan,Pune ,Cushion covers,1,399,399,Asha
+SO-10646,18/09/2026,Ritu Patil,Nagpur,Cushion covers,2,399,798,Asha
+SO-10686,18 Sep 2026,Rahul Mehta,Mumbai,Wall art,3,"₹2,200",6600,Asha
+SO-10683,19/09/2026,Manoj Deshmukh,Pune,Wall art,3,"2,200",6600,Kabir
+SO-10643,20/09/2026,Farhan Shah,Bombay,Cushion covers,2,399,798,Meera
+SO-10659,2026-09-20,Imran Mehta,mumbai,Rug,1,2899,2899,Asha
+SO-10684,20 Sep 2026,Vikram Shah,Nashik,Wall art,2,"2,200",4400,Rohan
+SO-10638,21/09/2026,Sneha Rao,Nagpur,Cushion covers,2,₹399,798,Meera
+SO-10645,2026-09-21,Divya Iyer,Nashik,Cushion covers,2,Rs. 399,798,Asha
+SO-10680,2026-09-21,Sneha Mehta,nagpur,Table lamp,1,Rs. 1650,1650,Asha
+SO-10642,22-09-2026,Anil Kulkarni,Bangalore,Cushion covers,2,399,798,Meera
+SO-10654,2026-09-22,Sneha Shah,Bombay,Bedsheet set,3,Rs. 1199,3597,Meera
+SO-10665,22-09-2026,Sneha Mehta,bangalore,Rug,1,2899,2899,Rohan
+SO-10671,22 Sep 2026,Imran Iyer,PUNE,Table lamp,3,1650,4950,Asha
+SO-10678,22 Sep 2026,Kavya Deshmukh,Nashik,Table lamp,3,Rs. 1650,4950,Asha
+SO-10679,22 Sep 2026,Kavya Joshi,Nasik,Table lamp,1,"1,650",1650,Rohan
+SO-10661,2026-09-23,Anil Rao,pune,Rug,1,Rs. 2899,2899,Meera
+SO-10625,25-09-2026,Manoj Khan,Nashik,Curtains,2,1450,2900,Kabir
+SO-10636,25 Sep 2026,Kavya Shah,Mumbai,Cushion covers,3,399,1197,Kabir
+SO-10670,25/09/2026,Pooja Kulkarni,Bombay,Table lamp,1,Rs. 1650,,Meera
+SO-10675,26 Sep 2026,Pooja Patil,Nagpur,Table lamp,1,"₹1,650",1650,Asha
+SO-10688,2026-09-26,Sanjay Nair,Mumbai,Wall art,1,"2,200",,Asha
+,,,,,,,,
+SO-10650,2026-09-27,Vikram Nair,Bangalore,Bedsheet set,1,1199,1199,Kabir
+SO-10689,27/09/2026,Neha Kulkarni,Nashik,Wall art,2,Rs. 2200,4400,Rohan
+SO-10649,28/09/2026,Farhan Deshmukh,Nasik,Bedsheet set,1,1199,1199,Meera
+SO-10651,28-09-2026,Sneha Rao,Nashik,Bedsheet set,1,Rs. 1199,,Kabir
+SO-10651,28-09-2026,Sneha Rao,Nashik,Bedsheet set,1,Rs. 1199,,Kabir
+SO-10655,28/09/2026,Sneha Patil,bangalore,Bedsheet set,1,Rs. 1199,,Kabir
+SO-10687,2026-09-28,Neha Nair,Pune,Wall art,2,Rs. 2200,4400,Asha
+SO-10682,29 Sep 2026,Sneha Rao,Bengaluru,Wall art,2,"₹2,200",4400,Kabir
+SO-10630,30-09-2026,Imran Nair,Mumbai,Curtains,1,"1,450",1450,Kabir
+SO-10692,2026-10-01,Sanjay Deshmukh,Bengaluru,Curtains,1,Rs. 1450,1450,Asha
+SO-10742,01/10/2026,Neha Rao,Nagpur,Table lamp,1,1650,1650,Rohan
+SO-10716,02-10-2026,Kavya Shah,pune,Bedsheet set,1,Rs. 1199,1199,Rohan
+SO-10735,02/10/2026,Sneha Joshi,bangalore,Rug,1,"₹2,899",2899,Rohan
+SO-10746,02 Oct 2026,Divya Kulkarni,Nagpur,Table lamp,2,1650,3300,Meera
+SO-10754,02/10/2026,Neha Deshmukh,Pune,Table lamp,2,Rs. 1650,3300,Meera
+,,,,,,,,
+SO-10756,02 Oct 2026,Sneha Iyer,nagpur,Table lamp,1,"₹1,650",1650,Kabir
+SO-10702,03-10-2026,Priya Deshmukh,pune,Cushion covers,1,399,399,Meera
+SO-10723,03-10-2026,Neha Deshmukh,bangalore,Bedsheet set,2,"1,199",2398,Kabir
+SO-10739,03/10/2026,Manoj Rao,Nasik,Rug,2,"2,899",5798,Kabir
+SO-10752,03/10/2026,Manoj Joshi,Bombay,Table lamp,1,Rs. 1650,1650,Kabir
+SO-10753,03 Oct 2026,Manoj Rao,Pune,Table lamp,1,1650,1650,Kabir
+SO-10763,2026-10-03,Farhan Joshi,Bengaluru,Wall art,2,Rs. 2200,4400,Asha
+SO-10699,04 Oct 2026,Imran Joshi,Bombay,Curtains,3,"₹1,450",4350,Kabir
+SO-10707,04-10-2026,Farhan Deshmukh,Bengaluru,Cushion covers,1,399,,Asha
+SO-10718,04/10/2026,Rahul Iyer,Mumbai,Bedsheet set,1,1199,1199,Kabir
+SO-10759,04 Oct 2026,Imran Nair,nagpur,Wall art,1,Rs. 2200,2200,Asha
+SO-10760,04 Oct 2026,Anil Joshi,Bengaluru,Wall art,2,"₹2,200",4400,Rohan
+SO-10771,2026-10-04,Rahul Khan,Nagpur,Wall art,1,"₹2,200",2200,Meera
+SO-10740,05/10/2026,Priya Mehta,bangalore,Rug,2,"2,899",5798,Kabir
+SO-10745,05-10-2026,Divya Nair,Bombay,Table lamp,1,Rs. 1650,1650,Kabir
+SO-10766,05/10/2026,Pooja Iyer,Nagpur,Wall art,1,"₹2,200",,Kabir
+SO-10768,07 Oct 2026,Manoj Shah,Nashik,Wall art,1,Rs. 2200,2200,Meera
+SO-10743,08-10-2026,Vikram Patil,Bangalore,Table lamp,1,"₹1,650",1650,Asha
+SO-10755,08/10/2026,Priya Rao,mumbai,Table lamp,1,1650,1650,Rohan
+SO-10690,2026-10-09,Arjun Mehta,mumbai,Curtains,1,"1,450",1450,Asha
+SO-10727,09/10/2026,Sanjay Patil,mumbai,Rug,1,"2,899",2899,Kabir
+SO-10717,10-10-2026,Farhan Mehta,Nashik,Bedsheet set,1,"1,199",1199,Meera
+SO-10731,2026-10-10,Anil Rao,Nashik,Rug,2,"2,899",5798,Asha
+SO-10738,10-10-2026,Imran Nair,Bombay,Rug,1,Rs. 2899,2899,Meera
+SO-10697,11-10-2026,Sanjay Mehta,Bangalore,Curtains,2,"₹1,450",2900,Meera
+SO-10701,2026-10-11,Vikram Rao,Mumbai,Cushion covers,2,399,798,Kabir
+SO-10736,12-10-2026,Rahul Deshmukh,Nashik,Rug,1,2899,2899,Asha
+SO-10765,12 Oct 2026,Divya Patil,Bangalore,Wall art,1,Rs. 2200,2200,Meera
+SO-10698,13/10/2026,Sneha Joshi,Bengaluru,Curtains,2,Rs. 1450,2900,Kabir
+SO-10711,13/10/2026,Sanjay Rao,Nasik,Cushion covers,2,399,798,Meera
+SO-10722,13-10-2026,Sanjay Nair,nagpur,Bedsheet set,1,1199,1199,Meera
+SO-10764,13-10-2026,Rahul Rao,Nashik,Wall art,2,"₹2,200",4400,Asha
+SO-10715,14-10-2026,Imran Nair,nagpur,Bedsheet set,1,1199,1199,Meera
+SO-10694,2026-10-15,Kavya Shah,Bangalore,Curtains,2,"1,450",,Meera
+,,,,,,,,
+SO-10695,15 Oct 2026,Anil Khan,Nagpur,Curtains,3,"1,450",4350,Kabir
+SO-10700,2026-10-15,Ritu Khan,Nagpur,Curtains,1,Rs. 1450,1450,Kabir
+SO-10728,15 Oct 2026,Sneha Nair,Bengaluru,Rug,2,"₹2,899",5798,Meera
+SO-10733,15 Oct 2026,Pooja Nair,Nagpur,Rug,2,"₹2,899",5798,Rohan
+SO-10749,15-10-2026,Arjun Joshi,nagpur,Table lamp,1,1650,1650,Rohan
+SO-10749,15-10-2026,Arjun Joshi,nagpur,Table lamp,1,1650,1650,Rohan
+SO-10724,17 Oct 2026,Vikram Rao,mumbai,Bedsheet set,1,"1,199",1199,Meera
+SO-10769,17/10/2026,Arjun Khan,Nasik,Wall art,2,Rs. 2200,4400,Asha
+SO-10719,18/10/2026,Arjun Rao,PUNE,Bedsheet set,3,1199,,Kabir
+SO-10758,18/10/2026,Rahul Patil,Nasik,Table lamp,3,"1,650",4950,Rohan
+SO-10710,19-10-2026,Sanjay Shah,Pune,Cushion covers,3,₹399,1197,Rohan
+SO-10721,19 Oct 2026,Divya Deshmukh,Nashik,Bedsheet set,2,1199,2398,Asha
+SO-10762,19/10/2026,Imran Patil,Bengaluru,Wall art,2,"2,200",4400,Meera
+SO-10705,2026-10-20,Kavya Joshi,Bombay,Cushion covers,1,399,399,Rohan
+SO-10708,2026-10-20,Vikram Shah,Mumbai,Cushion covers,3,399,1197,Meera
+SO-10714,20/10/2026,Neha Joshi,Pune,Bedsheet set,2,"₹1,199",2398,Meera
+SO-10757,20 Oct 2026,Anil Mehta,Bombay,Table lamp,1,"1,650",1650,Rohan
+SO-10730,2026-10-21,Kavya Shah,Nashik,Rug,1,Rs. 2899,2899,Asha
+SO-10732,2026-10-21,Arjun Deshmukh,Nagpur,Rug,1,2899,2899,Asha
+SO-10741,2026-10-21,Imran Joshi,Pune,Rug,1,"₹2,899",2899,Kabir
+SO-10767,2026-10-21,Priya Khan,pune,Wall art,1,2200,2200,Meera
+,,,,,,,,
+SO-10691,2026-10-22,Pooja Kulkarni,Bangalore,Curtains,1,1450,1450,Meera
+SO-10696,2026-10-22,Manoj Khan,pune,Curtains,1,1450,1450,Asha
+SO-10704,22 Oct 2026,Ritu Deshmukh,pune,Cushion covers,1,399,399,Meera
+SO-10706,22/10/2026,Priya Rao,Bengaluru,Cushion covers,2,399,,Meera
+SO-10744,22/10/2026,Kavya Iyer,Bengaluru,Table lamp,1,"₹1,650",1650,Kabir
+SO-10709,2026-10-23,Pooja Shah,mumbai,Cushion covers,1,399,399,Rohan
+SO-10761,2026-10-23,Anil Nair,Nashik,Wall art,1,2200,2200,Rohan
+SO-10693,24/10/2026,Farhan Rao,bangalore,Curtains,1,Rs. 1450,1450,Asha
+SO-10712,25-10-2026,Manoj Shah,Bombay,Cushion covers,2,399,,Rohan
+SO-10713,25 Oct 2026,Priya Mehta,Nagpur,Cushion covers,2,₹399,798,Kabir
+SO-10725,25 Oct 2026,Imran Patil,bangalore,Bedsheet set,1,Rs. 1199,1199,Rohan
+SO-10747,25 Oct 2026,Neha Joshi,mumbai,Table lamp,3,Rs. 1650,4950,Meera
+SO-10770,25/10/2026,Pooja Shah,Nashik,Wall art,3,"2,200",6600,Meera
+SO-10703,26/10/2026,Kavya Joshi,Bengaluru,Cushion covers,1,₹399,399,Meera
+SO-10737,26 Oct 2026,Priya Rao,Pune ,Rug,3,Rs. 2899,,Kabir
+SO-10750,2026-10-27,Sanjay Mehta,Pune ,Table lamp,1,"₹1,650",1650,Kabir
+SO-10720,28/10/2026,Anil Khan,Pune,Bedsheet set,3,Rs. 1199,3597,Meera
+SO-10729,2026-10-28,Sneha Patil,nagpur,Rug,3,Rs. 2899,8697,Kabir
+SO-10751,2026-10-28,Priya Joshi,Pune ,Table lamp,1,"1,650",1650,Meera
+SO-10726,2026-10-29,Ritu Iyer,mumbai,Bedsheet set,1,"₹1,199",,Asha
+SO-10734,2026-10-31,Farhan Rao,Pune,Rug,1,Rs. 2899,2899,Rohan
+SO-10748,31/10/2026,Neha Rao,Bengaluru,Table lamp,2,1650,3300,Kabir
+SO-10778,01/11/2026,Imran Khan,PUNE,Curtains,1,1450,1450,Rohan
+SO-10776,02/11/2026,Pooja Nair,nagpur,Curtains,3,"1,450",4350,Meera
+SO-10814,02/11/2026,Pooja Khan,Bengaluru,Rug,1,"₹2,899",2899,Kabir
+SO-10779,2026-11-03,Pooja Rao,Nagpur,Curtains,1,"1,450",1450,Asha
+SO-10789,03/11/2026,Divya Khan,bangalore,Cushion covers,1,₹399,399,Kabir
+SO-10800,03 Nov 2026,Sneha Deshmukh,nagpur,Bedsheet set,3,"₹1,199",3597,Kabir
+SO-10782,04-11-2026,Sneha Joshi,Nagpur,Curtains,1,"₹1,450",1450,Asha
+SO-10784,04-11-2026,Sneha Iyer,nagpur,Cushion covers,1,399,399,Asha
+SO-10787,04/11/2026,Neha Khan,pune,Cushion covers,1,399,399,Meera
+SO-10803,2026-11-04,Sanjay Patil,Pune,Bedsheet set,1,1199,1199,Meera
+SO-10832,04/11/2026,Neha Kulkarni,Pune,Wall art,2,"2,200",4400,Rohan
+SO-10802,2026-11-05,Priya Rao,mumbai,Bedsheet set,1,Rs. 1199,1199,Kabir
+SO-10812,2026-11-05,Farhan Rao,Bangalore,Rug,1,"2,899",2899,Meera
+SO-10821,05/11/2026,Kavya Patil,mumbai,Table lamp,3,Rs. 1650,4950,Asha
+SO-10825,06 Nov 2026,Pooja Joshi,Nasik,Table lamp,2,"₹1,650",3300,Meera
+SO-10801,2026-11-07,Pooja Rao,Nashik,Bedsheet set,1,"₹1,199",1199,Kabir
+SO-10805,2026-11-07,Arjun Khan,Nagpur,Bedsheet set,1,"₹1,199",1199,Meera
+SO-10826,07 Nov 2026,Vikram Kulkarni,Nashik,Wall art,1,"₹2,200",2200,Meera
+SO-10831,07/11/2026,Vikram Joshi,Nashik,Wall art,1,Rs. 2200,2200,Rohan
+SO-10783,09-11-2026,Neha Nair,Nashik,Curtains,1,"1,450",1450,Kabir
+SO-10819,09/11/2026,Farhan Nair,bangalore,Table lamp,3,1650,4950,Rohan
+SO-10793,2026-11-10,Manoj Kulkarni,Nasik,Cushion covers,1,399,399,Meera
+SO-10808,10/11/2026,Priya Deshmukh,mumbai,Rug,-1,2899,-2899,Meera
+SO-10830,10-11-2026,Manoj Khan,Nashik,Wall art,3,2200,6600,Kabir
+SO-10839,10 Nov 2026,Manoj Rao,Nashik,Wall art,2,Rs. 2200,4400,Kabir
+SO-10774,11 Nov 2026,Imran Mehta,Nasik,Curtains,1,Rs. 1450,1450,Kabir
+SO-10804,13 Nov 2026,Ritu Iyer,Nashik,Bedsheet set,2,"₹1,199",2398,Meera
+SO-10816,13-11-2026,Vikram Nair,Nasik,Table lamp,2,1650,3300,Kabir
+SO-10837,14-11-2026,Anil Deshmukh,Nagpur,Wall art,1,"2,200",2200,Rohan
+SO-10791,15 Nov 2026,Pooja Iyer,Bengaluru,Cushion covers,2,399,798,Rohan
+SO-10822,15-11-2026,Rahul Kulkarni,nagpur,Table lamp,1,Rs. 1650,1650,Kabir
+SO-10772,16 Nov 2026,Manoj Joshi,Nashik,Curtains,3,Rs. 1450,4350,Asha
+SO-10806,16-11-2026,Rahul Joshi,nagpur,Bedsheet set,1,"₹1,199",1199,Rohan
+SO-10835,16 Nov 2026,Vikram Rao,Nasik,Wall art,3,"2,200",6600,Asha
+SO-10811,17-11-2026,Vikram Nair,Bengaluru,Rug,2,Rs. 2899,5798,Asha
+SO-10788,18 Nov 2026,Farhan Joshi,Mumbai,Cushion covers,2,399,798,Asha
+SO-10824,18 Nov 2026,Sneha Joshi,Nagpur,Table lamp,1,"1,650",1650,Meera
+SO-10828,18 Nov 2026,Priya Nair,Bengaluru,Wall art,3,2200,,Kabir
+SO-10781,19/11/2026,Rahul Rao,Nasik,Curtains,1,1450,1450,Rohan
+SO-10807,19-11-2026,Vikram Khan,Bangalore,Rug,1,Rs. 2899,2899,Kabir
+SO-10810,2026-11-19,Arjun Mehta,Pune,Rug,2,Rs. 2899,5798,Kabir
+SO-10775,20 Nov 2026,Divya Khan,Nasik,Curtains,3,"₹1,450",4350,Kabir
+SO-10780,2026-11-20,Pooja Rao,nagpur,Curtains,1,Rs. 1450,1450,Asha
+SO-10815,2026-11-20,Manoj Nair,Nashik,Table lamp,2,"₹1,650",3300,Rohan
+SO-10777,21-11-2026,Imran Deshmukh,Nashik,Curtains,1,"1,450",1450,Rohan
+SO-10795,21 Nov 2026,Priya Joshi,mumbai,Cushion covers,1,₹399,399,Rohan
+SO-10799,21 Nov 2026,Farhan Deshmukh,Nasik,Bedsheet set,1,Rs. 1199,1199,Kabir
+SO-10833,21/11/2026,Rahul Rao,nagpur,Wall art,1,"2,200",,Asha
+SO-10840,21-11-2026,Manoj Iyer,bangalore,Wall art,2,"₹2,200",4400,Kabir
+SO-10796,22 Nov 2026,Kavya Rao,Bengaluru,Bedsheet set,2,"₹1,199",2398,Asha
+SO-10818,22/11/2026,Kavya Mehta,pune,Table lamp,1,1650,1650,Kabir
+SO-10834,22 Nov 2026,Arjun Iyer,Nagpur,Wall art,-1,"₹2,200",-2200,Kabir
+SO-10817,2026-11-23,Ritu Shah,Nasik,Table lamp,2,1650,,Meera
+SO-10827,23 Nov 2026,Sneha Rao,nagpur,Wall art,1,"2,200",2200,Meera
+SO-10773,24-11-2026,Kavya Iyer,bangalore,Curtains,2,Rs. 1450,2900,Meera
+SO-10809,24/11/2026,Pooja Shah,Nagpur,Rug,1,2899,2899,Asha
+SO-10820,24-11-2026,Sanjay Joshi,Bangalore,Table lamp,1,"1,650",1650,Kabir
+SO-10790,2026-11-25,Priya Iyer,Nasik,Cushion covers,2,Rs. 399,798,Asha
+SO-10792,25 Nov 2026,Manoj Shah,Pune,Cushion covers,1,₹399,399,Rohan
+SO-10798,25/11/2026,Imran Shah,nagpur,Bedsheet set,2,1199,2398,Meera
+SO-10813,2026-11-25,Arjun Deshmukh,bangalore,Rug,1,"₹2,899",,Asha
+SO-10785,26 Nov 2026,Pooja Rao,PUNE,Cushion covers,3,399,,Meera
+SO-10797,2026-11-27,Imran Nair,Nasik,Bedsheet set,1,"1,199",1199,Rohan
+SO-10794,28-11-2026,Imran Joshi,Nashik,Cushion covers,1,₹399,399,Rohan
+SO-10823,28 Nov 2026,Divya Iyer,Bangalore,Table lamp,3,"1,650",4950,Rohan
+SO-10786,29-11-2026,Divya Iyer,Nashik,Cushion covers,1,Rs. 399,399,Rohan
+SO-10829,29 Nov 2026,Farhan Iyer,Nasik,Wall art,2,"2,200",4400,Asha
+SO-10836,30/11/2026,Neha Joshi,Pune,Wall art,1,"2,200",2200,Rohan
+SO-10838,30 Nov 2026,Manoj Mehta,pune,Wall art,3,2200,6600,Asha

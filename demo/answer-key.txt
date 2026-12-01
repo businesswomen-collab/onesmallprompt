@@ -1,0 +1,55 @@
+# Answer key for the demo files
+
+Made-up data (home-furnishing shop, Jul-Nov 2026). Use these numbers to check Claude's answers in lessons 1.1-1.6. Claude may write amounts in Indian format (₹8,91,473 = ₹891,473).
+
+## sales_export_messy.csv: what's wrong with it
+- 353 data rows: 340 real orders, 9 exact duplicate rows, 4 blank rows
+- Dates in 4 formats (DD-MM-YYYY, DD/MM/YYYY, YYYY-MM-DD, '05 Nov 2026')
+- City spelled several ways (Pune/pune/PUNE/'Pune ', Mumbai/Bombay, Nashik/Nasik, Bengaluru/Bangalore)
+- Prices with ₹, commas and 'Rs.'; about 10% of Totals blank
+- 7 returns (Qty = -1)
+
+## After cleaning (matches sales_clean_reference.csv)
+- Orders: **340** (from 353 rows)
+- Total revenue (returns subtracted): **₹891,473**
+- Average order value: **₹2,622**
+- Returns: **7**
+
+## Revenue by month
+| Month | Revenue |
+|---|---|
+| Jul 2026 | ₹148,502 |
+| Aug 2026 | ₹193,638 |
+| Sep 2026 | ₹170,940 |
+| Oct 2026 | ₹212,034 |
+| Nov 2026 | ₹166,359 |
+
+## November vs October, by product
+| Product | Oct | Nov | Change |
+|---|---|---|---|
+| Curtains | ₹26,100 | ₹27,550 | ₹1,450 (+6%) |
+| Cushion covers | ₹8,778 | ₹6,783 | ₹-1,995 (-23%) |
+| Bedsheet set | ₹23,980 | ₹19,184 | ₹-4,796 (-20%) |
+| Rug | ₹69,576 | ₹23,192 | ₹-46,384 (-67%) |
+| Table lamp | ₹39,600 | ₹34,650 | ₹-4,950 (-12%) |
+| Wall art | ₹44,000 | ₹55,000 | ₹11,000 (+25%) |
+
+- Biggest fall Oct to Nov: **Rug**, ₹-46,384 (-67%)
+- Top product in November: **Wall art** (₹55,000)
+
+## Revenue by city (all months)
+| City | Revenue |
+|---|---|
+| Nashik | ₹222,497 |
+| Bengaluru | ₹200,294 |
+| Pune | ₹180,293 |
+| Nagpur | ₹144,195 |
+| Mumbai | ₹144,194 |
+
+## Revenue by salesperson (all months)
+| Salesperson | Revenue |
+|---|---|
+| Kabir | ₹273,550 |
+| Asha | ₹231,045 |
+| Meera | ₹201,331 |
+| Rohan | ₹185,547 |
