@@ -24,6 +24,12 @@
    "type": "story",
    "status": "queued",
    "at": "2026-12-02T09:17:00+05:30"
+  },
+  {
+   "name": "st-1202-prompt",
+   "type": "story",
+   "status": "queued",
+   "at": "2026-12-02T19:07:00+05:30"
   }
  ]
 }
