@@ -1,0 +1,17 @@
+DEMO FILE: a made-up quotation for practice. The company is invented.
+
+CRAFTLINE OFFICE SYSTEMS
+Quotation QT-CL-1187                         Date: 30 November 2026
+To: Riya Kapoor, Homestead Living
+
+Item: Ergonomic office chair, model CL-Flex (mesh back, adjustable arms, lumbar support)
+Quantity: 12
+Unit price: Rs 6,800 (exclusive of GST)
+GST: 18% extra
+Delivery: Rs 1,500 (inclusive of GST), within 10 working days of order
+Warranty: 3 years on frame and mechanism
+Payment terms: 50% advance with order, 50% on delivery
+Validity: this quotation is valid until 10 December 2026
+
+Varun Bedi, Sales, Craftline Office Systems
+sales@craftline.example.com

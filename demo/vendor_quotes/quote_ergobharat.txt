@@ -1,0 +1,20 @@
+DEMO FILE: a made-up quotation for practice. The company is invented.
+
+# Ergo Bharat Interiors: Quotation EB-Q-3051
+
+**Date:** 28 November 2026
+**Customer:** Homestead Living (attn. Riya Kapoor)
+
+| Item | Qty | Rate | Amount |
+|---|---|---|---|
+| Ergonomic chair, model Sahaj (fabric seat, mesh back) | 12 | Rs 6,200 | Rs 74,400 |
+| Delivery and installation | 1 | Rs 3,000 | Rs 3,000 |
+
+GST at 18% will be charged extra on all items.
+
+- **Delivery:** 21 days from receipt of payment
+- **Warranty:** 5 years on frame; 1 year on mechanism and fabric
+- **Payment:** 100% advance
+- **Validity:** 5 December 2026
+
+Ergo Bharat Interiors · hello@ergobharat.example.in
