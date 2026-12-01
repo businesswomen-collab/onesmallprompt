@@ -1,0 +1,34 @@
+Stop scrolling spreadsheets. Ask them questions.
+
+Lesson 1.2: upload a sales file to Claude and ask it questions in plain English. No formulas. Then check one number yourself.
+
+How: click + in the chat box, choose "Add files or photos", pick your file. Then ask these, one at a time:
+
+Which product made the most revenue in November?
+
+Which product fell the most from October to November, in ₹ and %?
+
+Total revenue by city, as a table, highest first.
+
+Who is our top salesperson, and by how much?
+
+What's one thing in this data I should look into?
+
+Check it before you trust it:
+1. Ask: "Show me how you calculated that."
+2. Check one number in the file yourself.
+3. Ask how duplicates, blank rows and returns were handled.
+
+With our free demo file (link in bio) you should see Wall art on top in November (₹55,000), Rug down ₹46,384 (-67%), and total revenue ₹8,91,473.
+
+Using your own file? Remove customer names and phone numbers first (lesson 1.5).
+
+Save this post so you have the 5 questions ready. Next: 1.3, turn the same file into a live dashboard.
+
+Stuck, or want help with your own data? Comment your question below and I'll help.
+Want a Claude automation for your job or industry? Comment the task. Each week I turn one request into a video.
+
+Tested on Claude's Free plan (Sonnet 5.5), 1 Dec 2026. Facts checked 1 Dec 2026.
+Independent lessons. Not affiliated with Anthropic.
+
+#claudeai #excel #dataanalysis #aiforwork #smallbusiness
