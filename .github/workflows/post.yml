@@ -1,0 +1,37 @@
+name: Post approved queue
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # every 30 minutes; GitHub may start it a little late
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: post-queue
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post the next due item
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_ID: "17841471885775423"
+          IG_HOST: graph.facebook.com
+        run: python3 bot/post_queue.py
+      - name: Save queue status
+        if: always()
+        run: |
+          if ! git diff --quiet bot/queue.json; then
+            git config user.name "onesmallprompt-bot"
+            git config user.email "onesmallprompt-bot@users.noreply.github.com"
+            git add bot/queue.json
+            git commit -m "Update post queue"
+            git pull --rebase
+            git push
+          fi
