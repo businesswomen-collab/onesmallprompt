@@ -93,7 +93,7 @@ def main():
     now = dt.datetime.now(dt.timezone.utc)
     due = [i for i in q["posts"] if i["status"] == "queued" and dt.datetime.fromisoformat(i["at"]) <= now]
     if not due:
-        print("Nothing due.")
+        print("Nothing due. Token check:", call(IG, {"fields": "username"}).get("username"))
         return
     item = sorted(due, key=lambda i: i["at"])[0]
     caption = (HERE / "posts" / f"{item['name']}.txt").read_text().strip()
