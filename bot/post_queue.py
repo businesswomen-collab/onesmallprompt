@@ -81,6 +81,11 @@ def publish(item, caption, alt):
             raise RuntimeError("reel.mp4 or cover.jpg not live")
         cid = call(f"{IG}/media", {"media_type": "REELS", "video_url": video, "cover_url": cover,
                                    "caption": caption, "share_to_feed": "true"}, "POST")["id"]
+    elif item["type"] == "story":
+        url = f"{SITE}/media/{name}/story.jpg"
+        if not live(url):
+            raise RuntimeError("story.jpg not live")
+        cid = call(f"{IG}/media", {"media_type": "STORIES", "image_url": url}, "POST")["id"]
     else:
         raise RuntimeError(f"unknown type {item['type']}")
     wait_ready(cid)
@@ -96,13 +101,14 @@ def main():
         print("Nothing due. Token check:", call(IG, {"fields": "username"}).get("username"))
         return
     item = sorted(due, key=lambda i: i["at"])[0]
-    caption = (HERE / "posts" / f"{item['name']}.txt").read_text().strip()
+    cap_f = HERE / "posts" / f"{item['name']}.txt"
+    caption = cap_f.read_text().strip() if item["type"] != "story" else ""
     alt_f = HERE / "posts" / f"{item['name']}.alt.txt"
     alt = alt_f.read_text().strip() if alt_f.exists() else ""
     try:
         if "[date" in caption:
             raise RuntimeError("caption still has a [date ...] placeholder")
-        found = already_posted(caption)
+        found = already_posted(caption) if caption else None
         if found:
             mid, link = found["id"], found.get("permalink", "")
             print("Already on the account; marking as posted.")
