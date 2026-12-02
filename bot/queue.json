@@ -25,8 +25,11 @@
   {
    "name": "story-1-2",
    "type": "story",
-   "status": "queued",
-   "at": "2026-12-02T09:17:00+05:30"
+   "status": "posted",
+   "at": "2026-12-02T09:17:00+05:30",
+   "media_id": "18479379436139434",
+   "permalink": "https://www.instagram.com/stories/onesmallprompt.ai/4043141096128995382",
+   "posted_at": "2026-12-02T08:26:37+00:00"
   },
   {
    "name": "st-1202-prompt",
