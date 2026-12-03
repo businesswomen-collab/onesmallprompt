@@ -43,8 +43,11 @@
   {
    "name": "st-1203-week",
    "type": "story",
-   "status": "queued",
-   "at": "2026-12-03T09:17:00+05:30"
+   "status": "posted",
+   "at": "2026-12-03T09:17:00+05:30",
+   "media_id": "18103944461421270",
+   "permalink": "https://www.instagram.com/stories/onesmallprompt.ai/4043756860834460938",
+   "posted_at": "2026-12-03T04:50:01+00:00"
   },
   {
    "name": "st-1203-quiz",
