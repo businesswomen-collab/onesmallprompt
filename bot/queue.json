@@ -73,8 +73,11 @@
   {
    "name": "story-rl-1",
    "type": "story",
-   "status": "queued",
-   "at": "2026-12-04T09:17:00+05:30"
+   "status": "posted",
+   "at": "2026-12-04T09:17:00+05:30",
+   "media_id": "18081113606720630",
+   "permalink": "https://www.instagram.com/stories/onesmallprompt.ai/4044494768201138966",
+   "posted_at": "2026-12-04T05:16:07+00:00"
   },
   {
    "name": "st-1204-tip",
