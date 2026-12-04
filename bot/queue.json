@@ -13,8 +13,11 @@
   {
    "name": "reel-rl-1",
    "type": "reel",
-   "status": "queued",
-   "at": "2026-12-04T09:07:00+05:30"
+   "status": "posted",
+   "at": "2026-12-04T09:07:00+05:30",
+   "media_id": "18072789455616204",
+   "permalink": "https://www.instagram.com/reel/DggyrNToHbi/",
+   "posted_at": "2026-12-04T03:57:41+00:00"
   },
   {
    "name": "reel-1-3",
