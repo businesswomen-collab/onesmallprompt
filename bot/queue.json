@@ -103,8 +103,11 @@
   {
    "name": "st-1205-fact",
    "type": "story",
-   "status": "queued",
-   "at": "2026-12-05T19:07:00+05:30"
+   "status": "posted",
+   "at": "2026-12-05T19:07:00+05:30",
+   "media_id": "17973651707965613",
+   "permalink": "https://www.instagram.com/stories/onesmallprompt.ai/4045490109591335511",
+   "posted_at": "2026-12-05T14:13:41+00:00"
   },
   {
    "name": "st-1206-ask",
