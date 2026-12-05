@@ -22,8 +22,11 @@
   {
    "name": "reel-1-3",
    "type": "reel",
-   "status": "queued",
-   "at": "2026-12-05T09:07:00+05:30"
+   "status": "posted",
+   "at": "2026-12-05T09:07:00+05:30",
+   "media_id": "18026261306931688",
+   "permalink": "https://www.instagram.com/reel/DgjYc-3RYPC/",
+   "posted_at": "2026-12-05T04:05:52+00:00"
   },
   {
    "name": "story-1-2",
