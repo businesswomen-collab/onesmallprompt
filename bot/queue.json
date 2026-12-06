@@ -112,8 +112,11 @@
   {
    "name": "st-1206-ask",
    "type": "story",
-   "status": "queued",
-   "at": "2026-12-06T11:07:00+05:30"
+   "status": "posted",
+   "at": "2026-12-06T11:07:00+05:30",
+   "media_id": "18121614182061183",
+   "permalink": "https://www.instagram.com/stories/onesmallprompt.ai/4045981542325558657",
+   "posted_at": "2026-12-06T06:30:04+00:00"
   },
   {
    "name": "st-1206-prompt",
