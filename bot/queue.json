@@ -130,8 +130,11 @@
   {
    "name": "st-1207-tip",
    "type": "story",
-   "status": "queued",
-   "at": "2026-12-07T19:07:00+05:30"
+   "status": "posted",
+   "at": "2026-12-07T19:07:00+05:30",
+   "media_id": "18077244866604440",
+   "permalink": "https://www.instagram.com/stories/onesmallprompt.ai/4046956324186013670",
+   "posted_at": "2026-12-07T14:46:48+00:00"
   }
  ]
 }
